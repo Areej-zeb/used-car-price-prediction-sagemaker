@@ -1,0 +1,26 @@
+{
+  "raw_rows": 4009,
+  "clean_rows": 3788,
+  "n_features": 74,
+  "numeric_features": [
+    "milage",
+    "horse_power",
+    "engine_capacity",
+    "cylinder_number",
+    "is_electric",
+    "age"
+  ],
+  "categorical_features": [
+    "brand",
+    "fuel_type",
+    "transmission",
+    "accident",
+    "clean_title"
+  ],
+  "train_rows": 3030,
+  "test_rows": 758,
+  "target": "price",
+  "target_column_index": 0,
+  "csv_has_header": false,
+  "random_state": 42
+}
